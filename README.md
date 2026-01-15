@@ -2,6 +2,23 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
 
+## Kata12 Prompt
+
+```
+Kata 12 — Tree Unlocks Features
+Task:
+Extend the previous kata to include:
+•	Lifecycle hooks
+•	@ViewChild
+•	Dependency Injection
+Constraints:
+•	Explain each feature using the tree mental model in comments
+Deliverable:
+•	Code + inline explanations
+Reflection Trigger:
+Which Angular concepts stop feeling magical once the tree is clear?
+```
+
 ## Development server
 
 To start a local development server, run:
