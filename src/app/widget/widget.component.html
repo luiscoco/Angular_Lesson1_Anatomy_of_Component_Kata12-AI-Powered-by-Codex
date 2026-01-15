@@ -1,0 +1,13 @@
+<section class="widget">
+  <header class="widget__header">
+    <h3 class="widget__title">{{ data.label }}</h3>
+    <span class="widget__id">di-id: {{ metricsId }}</span>
+  </header>
+  <p class="widget__value">{{ data.value }} {{ data.unit }}</p>
+  <p class="widget__status" *ngIf="statusMessage">{{ statusMessage }}</p>
+  <ul class="widget__events">
+    @for (event of events; track event) {
+      <li>{{ event }}</li>
+    }
+  </ul>
+</section>

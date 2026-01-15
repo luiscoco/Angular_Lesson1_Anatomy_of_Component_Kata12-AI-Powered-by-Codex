@@ -1,0 +1,19 @@
+<!--
+Tree Diagram:
+App (root)
+└─ Dashboard (branch)
+   └─ Widget (leaf)
+-->
+
+<main class="app">
+  <header class="app__header">
+    <h1>Component Tree Lab</h1>
+    <p>App owns the data and hands it down through the tree.</p>
+  </header>
+
+  <app-dashboard
+    [title]="dashboardTitle"
+    [note]="dashboardNote"
+    [widgetData]="widgetData"
+  ></app-dashboard>
+</main>
